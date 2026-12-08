@@ -1,0 +1,9 @@
+alz_outputs/
+outputs/
+models/
+*.pt
+*.zip
+data/
+OriginalDataset/
+__pycache__/
+.ipynb_checkpoints/
